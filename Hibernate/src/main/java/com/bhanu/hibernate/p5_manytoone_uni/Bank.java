@@ -1,24 +1,24 @@
-package com.alpha.relationship;
+package com.bhanu.hibernate.p5_manytoone_uni;
 
 import javax.persistence.Entity;
 import javax.persistence.Id;
 
 @Entity
-public class Adhar {
+public class Bank {
 
 	@Id
 	private int id;
-	private int adno;
+	private String name;
 	private String address;
 
-	public Adhar(int id, int adno, String address) {
+	public Bank(int id, String name, String address) {
 		super();
 		this.id = id;
-		this.adno = adno;
+		this.name = name;
 		this.address = address;
 	}
 
-	public Adhar() {
+	public Bank() {
 		super();
 	}
 
@@ -30,12 +30,12 @@ public class Adhar {
 		this.id = id;
 	}
 
-	public int getAdno() {
-		return adno;
+	public String getName() {
+		return name;
 	}
 
-	public void setAdno(int adno) {
-		this.adno = adno;
+	public void setName(String name) {
+		this.name = name;
 	}
 
 	public String getAddress() {

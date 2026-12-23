@@ -1,4 +1,4 @@
-package com.bhanu.hibernate.onetoone_by;
+package com.bhanu.hibernate.p2_onetoone_by;
 
 import javax.persistence.Entity;
 import javax.persistence.Id;

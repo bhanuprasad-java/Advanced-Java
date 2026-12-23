@@ -1,26 +1,36 @@
-package com.alpha.relationship;
+package com.bhanu.hibernate.p3_onetomany_uni;
+
+import java.util.Arrays;
+import java.util.List;
 
 import javax.persistence.EntityManager;
 import javax.persistence.EntityManagerFactory;
 import javax.persistence.EntityTransaction;
 import javax.persistence.Persistence;
 
-public class ProgramDriver {
+public class CreateColumn {
 
 	public static void main(String[] args) {
 		EntityManagerFactory emf = Persistence.createEntityManagerFactory("app");
 		EntityManager em = emf.createEntityManager();
 		EntityTransaction et = em.getTransaction();
 
-		Adhar a = new Adhar(101, 255355, "HY");
-		Citizen c = new Citizen(201, "sai", 21, a);
+		Employee e1 = new Employee(101, "Rahul", 5000);
+		Employee e2 = new Employee(102, "Ajith", 500);
+		Employee e3 = new Employee(103, "Rohith", 5000);
+
+		List<Employee> elist = Arrays.asList(e1, e2, e3);
+
+		Company c = new Company(201, "Wipro", elist);
 
 		et.begin();
 
-		em.persist(a);
+		em.persist(e1);
+		em.persist(e2);
+		em.persist(e3);
+
 		em.persist(c);
 
 		et.commit();
-
 	}
 }

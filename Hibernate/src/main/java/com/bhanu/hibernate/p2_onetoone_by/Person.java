@@ -1,31 +1,30 @@
-package com.bhanu.hibernate.onetoone_uni;
+package com.bhanu.hibernate.p2_onetoone_by;
 
 import javax.persistence.Entity;
 import javax.persistence.Id;
+import javax.persistence.OneToOne;
 
 @Entity
-public class Student {
+public class Person {
 
 	@Id
 	private int id;
 	private String name;
 	private int age;
-	private String couse;
 
-	public void setCouse(String couse) {
-		this.couse = couse;
-	}
+	@OneToOne
+	private PanCard pan;
 
-	public Student() {
-		super();
-	}
-
-	public Student(int id, String name, int age, String couse) {
+	public Person(int id, String name, int age, PanCard pan) {
 		super();
 		this.id = id;
 		this.name = name;
 		this.age = age;
-		this.couse = couse;
+		this.pan = pan;
+	}
+
+	public Person() {
+		super();
 	}
 
 	public int getId() {
@@ -52,8 +51,12 @@ public class Student {
 		this.age = age;
 	}
 
-	public String getCouse() {
-		return couse;
+	public PanCard getPan() {
+		return pan;
+	}
+
+	public void setPan(PanCard pan) {
+		this.pan = pan;
 	}
 
 }

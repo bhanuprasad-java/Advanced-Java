@@ -1,4 +1,4 @@
-package com.bhanu.hibernate.onetoone_uni;
+package com.bhanu.hibernate.p1_onetoone_uni;
 
 /*
  * =============================================================================

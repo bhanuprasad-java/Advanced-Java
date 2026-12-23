@@ -1,4 +1,4 @@
-package com.alpha.relationship;
+package com.bhanu.hibernate.p0_practice;
 
 import javax.persistence.EntityManager;
 import javax.persistence.EntityManagerFactory;
